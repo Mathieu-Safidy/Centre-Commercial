@@ -1,0 +1,9 @@
+<h2>Valeur :</h2>
+
+<ul>
+  @for ( test of tests ; track test.id) {
+    <li>{{ test.text }}</li>
+  }
+</ul>
+
+<p *ngIf="tests.length === 0">Aucune donnée disponible.</p>
